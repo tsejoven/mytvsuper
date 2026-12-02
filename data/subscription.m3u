@@ -1,66 +1,340 @@
 #EXTM3U x-tvg-url="http://epg.51zmt.top:8000/e.xml"
-#EXTINF:-1 group-title="港澳台" tvg-name="CNN",CNN
-http://caonima.898757.xyz/l/1wfNPMNQCRwFj66oMQouflXn8g6d-Hxz-HnVnWgIPMby2URykJrojXpYXj6WtoQO/play
-#EXTINF:-1 group-title="港澳台" tvg-name="CNN",CNN (線路2)
-http://caonima.898757.xyz/l/OKW338KNtwVNLLV3G2lyaYCARyfAuy5n9Qscgx8WmlPjLQcmEmsGRUkip2NSbu08/play
-#EXTINF:-1 group-title="港澳台" tvg-name="CNN",CNN (線路3)
-http://caonima.898757.xyz/l/EOJObJonsA2G-1XGszpYDip7SmeTYztwrlqZbXjUBs1MF3YWn5PQuabOXPtQI0hk/play
 #EXTINF:-1 group-title="港澳台" tvg-name="CNN backup",CNN backup
 http://caonima.898757.xyz/l/VggIvW3pYhTrpz9Qf7S5Dh7Y5JPid-WBkVmw5V6ntrt0CPlT65eocPz5CfE_DSVa/play
 #EXTINF:-1 group-title="港澳台" tvg-name="CNN backup",CNN backup (線路2)
-http://caonima.898757.xyz/l/6pInCV4jhLYdvd5yGSSCIafU8Mfber18OvEH2xKfKzki7NqDRuJoDCEzspmYf7eE/play
-#EXTINF:-1 group-title="港澳台" tvg-name="CNN backup",CNN backup (線路3)
 http://caonima.898757.xyz/l/STm5A_lSSzoi057vaFlclN7NIaixRmZ4bXPAMP4pP76uXO7if6qzXJPt1pwAZnwf/play
-#EXTINF:-1 group-title="體育節目" tvg-name="Astro Beinsports 1",Astro Beinsports 1
-http://caonima.898757.xyz/l/c3Lchd4lk8rfEilo4kdbJy3wohNratj_xoGYD85ror6AOja095YnxbVSFEKVh85a/index.m3u8
-#EXTINF:-1 group-title="體育節目" tvg-name="Astro Beinsports 2",Astro Beinsports 2
-http://caonima.898757.xyz/l/HNulvlVbN6bxTuKmfT6fLVz7Copek1vcZ0xgw22S5_O_qY__oFVBtMDBCt8bjR3Q/index.m3u8
-#EXTINF:-1 group-title="體育節目" tvg-name="Astro Beinsports 3",Astro Beinsports 3
-http://caonima.898757.xyz/l/D3tkFE3TcQeo6eTyG2Jp9DTjXdqtkQYJW_RI3qOYyuUrjwBUdCb2VdLI3OBeJhSU/index.m3u8
-#EXTINF:-1 group-title="體育節目" tvg-name="TNT Sports 2",TNT Sports 2
-http://caonima.898757.xyz/l/1b2-JYS5lgirJNwTUuzlfzBTmpjgxyv_Nb0RKshuNVdWkxTwyt5GXEfrlKA6sVtd/index.m3u8
+#EXTINF:-1 group-title="港澳台" tvg-name="CNN backup",CNN backup (線路3)
+http://caonima.898757.xyz/l/6pInCV4jhLYdvd5yGSSCIafU8Mfber18OvEH2xKfKzki7NqDRuJoDCEzspmYf7eE/play
+#EXTINF:-1 group-title="港澳台" tvg-name="HBO Family",HBO Family
+http://caonima.898757.xyz/l/2SNMdJZgve6wC4Ri0x-dcBfQff0NRrh2iDcDZ310IRBQhim97e5lG7eqwRFLhwyP/play
+#EXTINF:-1 group-title="港澳台" tvg-name="HBO Family",HBO Family (線路2)
+http://caonima.898757.xyz/l/0NXBKa2HlSKxx2NYeki7dSQ6LrPO8LJPJGLDLxp8qYPbx9eSEuX-2nxTEIHnY0Ly/play
+#EXTINF:-1 group-title="港澳台" tvg-name="Foodnetwork Hd",Foodnetwork Hd
+http://caonima.898757.xyz/l/mZP0C8sAkJMehBAJ7RNXwzzcWq5xlLLqb6CMCUzLfZAdJyVW-vJ0u5N0YLe0VeVK/play
+#EXTINF:-1 group-title="港澳台" tvg-name="Foodnetwork Hd",Foodnetwork Hd (線路2)
+http://caonima.898757.xyz/l/NVVCnpPAyktuH6ZrQbE9unZ_6v1DeYzN8w1dGagZWMx6lSCUrpe9l9ce7idbnQJf/play
+#EXTINF:-1 group-title="港澳台" tvg-name="HBO Signature",HBO Signature
+http://caonima.898757.xyz/l/J6ieEhjN5DKmvWuvmIQ3YbNCKREL5gn6GQA3aaQyw-YwWLyX8xFMqcF6g_lY6e-d/play
+#EXTINF:-1 group-title="港澳台" tvg-name="HBO Signature",HBO Signature (線路2)
+http://caonima.898757.xyz/l/7r4AjIO6_ITxaX_Lvwkmkx2gLfiNHwmS-RYUEkDRf24KSp0bKzRsT3fuLMojT7nz/play
+#EXTINF:-1 group-title="港澳台" tvg-name="HBO Hits",HBO Hits
+http://caonima.898757.xyz/l/RVRgTUrl6rJdsfX4YcWlzu3zshvXQ5D9LPspZhpvgv4kwU_zAwDTELkmDZtvP2S4/play
+#EXTINF:-1 group-title="港澳台" tvg-name="HBO Hits",HBO Hits (線路2)
+http://caonima.898757.xyz/l/vArxQYsNOqtGAWKS-of-rwe0xGiDp5Caje52dYCv8c8qmU8l9V2vW-Gsq5Gr7e1y/play
+#EXTINF:-1 group-title="港澳台" tvg-name="Cartoon Network",Cartoon Network
+http://caonima.898757.xyz/l/tx0WJgzC0pbLn9h-I01FyZ4J_waz2VmLCAzx8mGuR697ZQAVUWm8jilUzmULRLGl/index.m3u8
+#EXTINF:-1 group-title="港澳台" tvg-name="Cartoon Network",Cartoon Network (線路2)
+http://caonima.898757.xyz/l/i3omYYnxngg292lWGvYcyY6r5yQ9FJhPrJffEgTVdThbho2Vw38RzEQDuJb9xzNW/play
+#EXTINF:-1 group-title="港澳台" tvg-name="Cartoon Network",Cartoon Network (線路3)
+http://caonima.898757.xyz/l/9_jvh-k7E2G5it2xUbZB0sHQt5vX_wPv4uq5yutZRzR-ycZZ3UIJGh8yel2iIXpS/play
+#EXTINF:-1 group-title="港澳台" tvg-name="Asia Food Network",Asia Food Network
+http://caonima.898757.xyz/l/cGavE8iffgzxGeQwEhgbROLdnOGDgD4KDBKEgbp1G3qoekQMurPkxbvy8ZSK2TiO/play
+#EXTINF:-1 group-title="港澳台" tvg-name="Asia Food Network",Asia Food Network (線路2)
+http://caonima.898757.xyz/l/HU0-9zm_Bh2TuWOwfPBKTBdeXLr1Tza8lD-nv66CJYIlRR0xUgDPOiklO_FDsXV7/play
+#EXTINF:-1 group-title="港澳台" tvg-name="Asia Food Network",Asia Food Network (線路3)
+http://caonima.898757.xyz/l/IBMZxJ_GitvP2cPVgoQ0JCvR__R0iDcmkrEtE65A5qyPWlofT7DlfzlbD6u-wkb_/play
+#EXTINF:-1 group-title="港澳台" tvg-name="TVB Jade",TVB Jade
+http://caonima.898757.xyz/l/TembFA4Rpfu5k9lUd4g2U_NPOAgQ2pVwMXEMr4-pYu57SVrcdzGBywZxap6Caxqt/play
+#EXTINF:-1 group-title="港澳台" tvg-name="Discovery Asia",Discovery Asia
+http://caonima.898757.xyz/l/33K95NSQfI8dnyDDcBTnTFvGgiZAERJiUFtpSbAi08AmVhl361V_L3EdP3uP8wAt/index.m3u8
+#EXTINF:-1 group-title="港澳台" tvg-name="Discovery Asia",Discovery Asia (線路2)
+http://caonima.898757.xyz/l/Ju8Gpl0sRJfiYc9m2c-r8OGt3XIqw1VIBHVFSq_-v0bRqoQB6Smdzyy_l_C1fq1x/play
+#EXTINF:-1 group-title="港澳台" tvg-name="Discovery Asia",Discovery Asia (線路3)
+http://caonima.898757.xyz/l/GDXk8zHX2p0hIEsq60p-T8CaSeLGWgesSAO2nRVAVHTuXlXyhmMgM0fQEjJL7P7x/play
+#EXTINF:-1 group-title="港澳台" tvg-name="TVB Asia",TVB Asia
+http://caonima.898757.xyz/l/tAQfGFBtTdzLFBv7vbYAMxTXsi4nV9b8dFY3VdWwaZnQfIY4TOMBkjcLsDFtTPGI/play
+#EXTINF:-1 group-title="港澳台" tvg-name="TVB Asia",TVB Asia (線路2)
+http://caonima.898757.xyz/l/ueosnPBYTOL6QsxekpHnsYYpnnEDBfvihbHpSboeu-N6kjQSBHTTuO8Adr2gIvd8/play
+#EXTINF:-1 group-title="港澳台" tvg-name="TVB Entertainment",TVB Entertainment
+http://caonima.898757.xyz/l/GEZNmH0drtU32I3SEKepyVZe8IeLOnbfAerdN30h1oyEIhWZ6lzYHmEsNVQqqemt/play
+#EXTINF:-1 group-title="港澳台" tvg-name="TVB Entertainment",TVB Entertainment (線路2)
+http://caonima.898757.xyz/l/pSgdL69cLiHFOqCC6LhF1mdtbMBCJO4ZiBz8Z6QRVS6RFiqiZ8PZ_EI8lSRbDgCa/play
+#EXTINF:-1 group-title="港澳台" tvg-name="TVB Classic",TVB Classic
+http://caonima.898757.xyz/l/99FtYNCgN2IFaxuLBpAXldpTIhyHlPotlOKW5e71ypx3VPJP2isjkZ15qjHgwIxe/play
+#EXTINF:-1 group-title="港澳台" tvg-name="TVB Classic",TVB Classic (線路2)
+http://caonima.898757.xyz/l/7DpB-OAHlkrU-4fuEB8tr864-_huNNGnQJ_cdW48eA3bbD0dvf3tH0h9WKPcMtkp/play
+#EXTINF:-1 group-title="體育節目" tvg-name="Eurosport",Eurosport
+http://caonima.898757.xyz/l/QfZduNwdrnba6JkhwEJJPqkMv_rY8Ztz9ZrGxU8pWl0R7_jJ7Mp-BOtVOemLRjsB/play
+#EXTINF:-1 group-title="體育節目" tvg-name="Eurosport",Eurosport (線路2)
+http://caonima.898757.xyz/l/vbkfYbnLxpgcGLR0AINpEt4kyNLu6J9IsebfCtyk_1IN5ZK703kEJYXbGUK4vavq/play
+#EXTINF:-1 group-title="港澳台" tvg-name="CNN",CNN
+http://caonima.898757.xyz/l/1wfNPMNQCRwFj66oMQouflXn8g6d-Hxz-HnVnWgIPMby2URykJrojXpYXj6WtoQO/play
+#EXTINF:-1 group-title="港澳台" tvg-name="CNN",CNN (線路2)
+http://caonima.898757.xyz/l/EOJObJonsA2G-1XGszpYDip7SmeTYztwrlqZbXjUBs1MF3YWn5PQuabOXPtQI0hk/play
+#EXTINF:-1 group-title="港澳台" tvg-name="NHK Premium",NHK Premium
+http://caonima.898757.xyz/l/xv9o3M0FZgpkMGScwgrODGoVceVTC443JuMXgQCnYqFssmCe4J37v1yERj4dB3R6/play
+#EXTINF:-1 group-title="港澳台" tvg-name="NHK Premium",NHK Premium (線路2)
+http://caonima.898757.xyz/l/PxU13spfdiReTDOY2D5CJ1Fv9BG6878cQg3ZTq1FJD7Kuohkwa21OWsMa6Cx254Z/play
+#EXTINF:-1 group-title="體育節目" tvg-name="Supersports 2",Supersports 2
+http://caonima.898757.xyz/l/jnmDQG8LZDoZNbL2qR7ib1FlW4tDxG_vBy9mfQra563t0zXp8yOwEgkxWfXmAmaw/play
+#EXTINF:-1 group-title="體育節目" tvg-name="Astro W-Sports",Astro W-Sports
+http://caonima.898757.xyz/l/pr41hhD7WMkaILyjyNFhJsCjgMXI-rHV0wVscckrU-2Ti_5TWn8hBsHRXIaWsmza/play
+#EXTINF:-1 group-title="港澳台" tvg-name="Elta体育1台",Elta体育1台
+http://caonima.898757.xyz/l/GnwepnL92DNUnyhu26DtylPZx24722pVZ50w4ApV_v4ovPeEdnKZT2fNcfYu9MVR/play
+#EXTINF:-1 group-title="港澳台" tvg-name="Elta体育1台",Elta体育1台 (線路2)
+http://caonima.898757.xyz/l/0jC2mTUdDpwImzTmuhs4GAEcIdDlN7_V9YPyMgAcW85-304oTfVP2CHhf8Vy4Ll_/index.m3u8
+#EXTINF:-1 group-title="港澳台" tvg-name="Elta体育1台",Elta体育1台 (線路3)
+http://caonima.898757.xyz/l/FsHRl-lujBj9n9_qbHn4VlsDvoTaVTfKkZZk46OTPXgG-LO5mUhh7-Z6JRiwYdwj/play
+#EXTINF:-1 group-title="港澳台" tvg-name="Elta體育3台",Elta體育3台
+http://caonima.898757.xyz/l/fr6IGl5ht-XzUidggVDJPnFfjZXvMlM1GIPa0SlktCK4nzYgjcrBXya0QzgnEwJT/play
+#EXTINF:-1 group-title="港澳台" tvg-name="Elta體育3台",Elta體育3台 (線路2)
+http://caonima.898757.xyz/l/bWP_rj1Qee43CIj4KrzLsRyzlWG_7YHmBQIGJ3_cMYRRf7_IqFwLCaWGbphpAnYJ/play
+#EXTINF:-1 group-title="港澳台" tvg-name="Elta體育3台",Elta體育3台 (線路3)
+http://caonima.898757.xyz/l/hRyzXM3laqxLFXfvy0eKcyS6jDxH3ZxBY5kf8v4UDJ4CsVngGQ77sn5muhvSYBt6/index.m3u8
+#EXTINF:-1 group-title="港澳台" tvg-name="Elta体育4台",Elta体育4台
+http://caonima.898757.xyz/l/w9-LhcIDL8_39i_B9cg_s1_p1KvoVmxvZcOu5tOLu_dBG8ocquMP2kDUPJkl8BGQ/play
+#EXTINF:-1 group-title="港澳台" tvg-name="Elta体育4台",Elta体育4台 (線路2)
+http://caonima.898757.xyz/l/v1tOja_LuDWCdkQz6NRPGNg8cxKe6xq0gBpa7oRH0Ah9EHt51JCphhzdUF4kbjlI/play
+#EXTINF:-1 group-title="體育節目" tvg-name="NBA TV",NBA TV
+http://caonima.898757.xyz/l/B9YetksIpv2flPe7afXbEs81IWeZB3T0LcIIJ_WfoSh3P_S2ipeaWuYAZjA5k57w/play
+#EXTINF:-1 group-title="體育節目" tvg-name="RTM Sports HD",RTM Sports HD
+http://caonima.898757.xyz/l/Yz81W1z1qIeYlqCXbHQ4KKOIlQwJbtseJs57aLvjngzG6BFLX-YSfVVWt6SubUFM/play
+#EXTINF:-1 group-title="央視頻道" tvg-name="CCTV-5 體育",CCTV-5 體育
+http://caonima.898757.xyz/l/pRbMZNO-K_aw6SX7mVIypyt79xk6TyQIYUS9DUx9dlHRQBcO0ypo1ehm4qnbZUUC/play
+#EXTINF:-1 group-title="央視頻道" tvg-name="CCTV-5 體育",CCTV-5 體育 (線路2)
+http://caonima.898757.xyz/l/Iq2l1Ku9E3SOKBgTfAeRfW11AftlZEvWNZ3DhF4pRiqnvYbh2tuBPON3M5dYSJln/play
+#EXTINF:-1 group-title="央視頻道" tvg-name="CCTV-5+ 體育",CCTV-5+ 體育
+http://caonima.898757.xyz/l/6CAMG5eNWYjKddbg-1EnHUYA5RaZXYXAOw8iiar06OJgVPdsyQykRqkyKPUeRRwz/play
+#EXTINF:-1 group-title="央視頻道" tvg-name="CCTV-5+ 體育",CCTV-5+ 體育 (線路2)
+http://caonima.898757.xyz/l/JMdqzh-Oox2FwEYSTOEZeD-sSS77Tb4umrWuBJgIoOPm7jBJXIoMDv95JTUniSlx/play
+#EXTINF:-1 group-title="體育節目" tvg-name="Tnt Sports 1",Tnt Sports 1
+http://caonima.898757.xyz/l/EOIOPCCPxI5tB-68XQbg2qIFxz9PtXlIuzw9oKvfgdr9bS25jYx_HtTBWAl43ied/play
+#EXTINF:-1 group-title="體育節目" tvg-name="TNT Sports 3",TNT Sports 3
+http://caonima.898757.xyz/l/mM4LT6WD2EEChZxYdIQAQMS5mGb8Muqzl6fJNXWt2TGBhVC47Go0EQCcGKB-JUyx/play
+#EXTINF:-1 group-title="體育節目" tvg-name="Skysports Cricket",Skysports Cricket
+http://caonima.898757.xyz/l/itnlKqfaw35nLGiQ0t2lN0itCkL1QHxzeWZlANit4BleQ24_xHMPkIBr4GYD3nlD/play
+#EXTINF:-1 group-title="體育節目" tvg-name="Skysports EPL",Skysports EPL
+http://caonima.898757.xyz/l/coJGfL0TjKjTGpSZnGTWgEGYfOz2WerWEPJ_3_KatrpzBfXXA8xX0ZMM-IeGYDls/play
+#EXTINF:-1 group-title="體育節目" tvg-name="Skysports Main Event",Skysports Main Event
+http://caonima.898757.xyz/l/8HOUszZuqrk5wsFm1PdtZrJz-Nm8gAjWBFzvG2LhKx_NhU81lSYcUKU_Ijc5yCeI/play
 #EXTINF:-1 group-title="體育節目" tvg-name="Skysports Mix",Skysports Mix
-http://caonima.898757.xyz/l/Znq6BjzKd6ls9QFbT8PFDze-FTkY5tnbTEvqZAHNZ8FfSJ2vkDNvOUaQqLBnaErw/index.m3u8
-#EXTINF:-1 group-title="港澳台" tvg-name="HOY资讯台",HOY资讯台
-http://caonima.898757.xyz/l/r5oOU8dcVIKbexO7SMncD_f0HlDg4U8eZR5T5BvMxltYB6EXsRCS89fivTaie7qU/index.m3u8
-#EXTINF:-1 group-title="港澳台" tvg-name="凤凰中文",凤凰中文
-http://caonima.898757.xyz/l/CCS2Dywd11Nfz558QSIxYOgVMBQcSDy3dki6hOct9j1Vc-aWspWNepSYXHpUgHiM/index.m3u8
+http://caonima.898757.xyz/l/HsCF5mokoy7hwvZffbitRcCTSbt2ZhTBm1MDRVNrc3AXiv6gviGRuHmOKNamDdWF/play
+#EXTINF:-1 group-title="體育節目" tvg-name="Skysports News",Skysports News
+http://caonima.898757.xyz/l/h7FJxBWaZ-adKpAiYADTBf_BmSlvpeCBNTdriLAIDuVAwzYE-9tShDJCw2z1WYHz/play
+#EXTINF:-1 group-title="體育節目" tvg-name="Skysports Arena",Skysports Arena
+http://caonima.898757.xyz/l/hmEq0PAKABViRFXXm2BMJoGsxBtxAeC_HOcE8jd8qXilc4aaMz_i-sSA7PgBf17q/play
+#EXTINF:-1 group-title="央視頻道" tvg-name="CCTV-1 綜合",CCTV-1 綜合
+http://caonima.898757.xyz/l/5h00C2E8WQWDb_rjrvhlLDpx9EMvx0V-jZTjJBpVfpdmsldeEHRBmlr2dNQy_1Jv/play
+#EXTINF:-1 group-title="央視頻道" tvg-name="CCTV-2 財經",CCTV-2 財經
+http://caonima.898757.xyz/l/t7Omtru6yKFWJOG4ZGp2cG3-jH4eXhtOO2cZ6zXcV0mdj-UX8ri3REzyoGqwr1ow/play
+#EXTINF:-1 group-title="央視頻道" tvg-name="CCTV-3 綜藝",CCTV-3 綜藝
+http://caonima.898757.xyz/l/NceQEH18IsDRDTmQFIdNc03k5QJz5Uc9YZoSKq2aAp_Z91Jh0xddt10qAC7WurHV/play
+#EXTINF:-1 group-title="央視頻道" tvg-name="CCTV-4 中文國際 (備:1)",CCTV-4 中文國際 (備:1)
+http://caonima.898757.xyz/l/dBT8YurXibzKhJ45XqJFJRnqq4Q0uAXLBwvV1JThwwRBDuI0_GRslNr9r_wzr9Uk/play
+#EXTINF:-1 group-title="央視頻道" tvg-name="CCTV-6 電影",CCTV-6 電影
+http://caonima.898757.xyz/l/wFPhvLcfMwE44giDNhQOuE-BjZTsWzJzaVKKlt9U3stjuaJKZKx-R0G32n380rTi/play
+#EXTINF:-1 group-title="央視頻道" tvg-name="CCTV-6 電影",CCTV-6 電影 (線路2)
+http://caonima.898757.xyz/l/br-hUgHX-TtrcJw4JDagu9dr69uq1-nWCIuQWAXx2HKhjTthxxFhTf2pv0l9nJYh/play
+#EXTINF:-1 group-title="央視頻道" tvg-name="CCTV-8 電視劇",CCTV-8 電視劇
+http://caonima.898757.xyz/l/Pd-1Us7gCOUyFGgsNrHzxKgvUs776Ozmlm0CsJkj5Q75IyF4mk_J6lGy9bGD_F_p/play
+#EXTINF:-1 group-title="央視頻道" tvg-name="CCTV-9 紀錄",CCTV-9 紀錄
+http://caonima.898757.xyz/l/43R95xCnj39EUHoqO5kW1-dn7vvhkNPD3kVkmIYk9JHhybW2jZNF-ddkNuC6AoRT/play
+#EXTINF:-1 group-title="央視頻道" tvg-name="CCTV-10 科教",CCTV-10 科教
+http://caonima.898757.xyz/l/Xd4_PATFQas5WjJxSS0lmdhRK7SfOSs0ZOm8Z2UocwW1-zk5YzcJSAwDbHIlPg6C/play
+#EXTINF:-1 group-title="央視頻道" tvg-name="CCTV-12 社會與法",CCTV-12 社會與法
+http://caonima.898757.xyz/l/GtEPCnnucpDkqsh46-Xyc1d76Jy4cJRFp2Yi4JOeRba-p_4t3z74DvpzZqXSYX-k/play
+#EXTINF:-1 group-title="央視頻道" tvg-name="CCTV-15 音樂",CCTV-15 音樂
+http://caonima.898757.xyz/l/L7Ih68O2BG7EPz_PrhhsiUqHepkXiu_71jouOIpCxfeAPu6Ybyxct1ZWtzk7mnXv/play
+#EXTINF:-1 group-title="省級衛視" tvg-name="湖南卫视",湖南卫视
+http://caonima.898757.xyz/l/PepREDfqy31Bd1BfpnRPMKXxkREl1TNitiInmJ3-iJ_zFmjyE8zed5_mTEgCxIsD/play
+#EXTINF:-1 group-title="省級衛視" tvg-name="浙江卫视",浙江卫视
+http://caonima.898757.xyz/l/2Bmu5keeFxHSEoBGGfqd_yC65cqTNGKc4xrOjHGkM7glNRpruQfYeDCpy86zZwED/play
+#EXTINF:-1 group-title="省級衛視" tvg-name="江苏卫视",江苏卫视
+http://caonima.898757.xyz/l/nl2S3vu8czLGatV930lLBVfSluWUGLtyV59h9gB80w8B47Cqv6GEDSukwqPkAGtq/play
+#EXTINF:-1 group-title="央視頻道" tvg-name="CCTV-13 新聞與頻道",CCTV-13 新聞與頻道
+http://caonima.898757.xyz/l/iJ5W3fYQANFetguIeyA7N4COaaoX8d2IKqD_gDi-Xl7DLDSqiF1c8T12pUD0Qv7v/play
+#EXTINF:-1 group-title="央視頻道" tvg-name="CCTV-13 新聞與頻道",CCTV-13 新聞與頻道 (線路2)
+http://caonima.898757.xyz/l/T1kZXLy4jIpkLgF267zceUtT_0AeQSy0t5mQOY8LI5_eMr2AgqsJD_x-L5sKxHHZ/play
+#EXTINF:-1 group-title="省級衛視" tvg-name="深圳卫视",深圳卫视
+http://caonima.898757.xyz/l/3KCnQ7kKin3O5d8_VQuPdOsiN7Zm613Qky_EcLVlkU35F4r__v_GV8d2vPoC8zV6/play
+#EXTINF:-1 group-title="省級衛視" tvg-name="福建东南卫视",福建东南卫视
+http://caonima.898757.xyz/l/n9iyPe1pn8zLKQZ3zQQi0MDaeDbyBYh1mevAXEJ6hM-2YoBV4rP_sG_rqGrDpQ8N/play
+#EXTINF:-1 group-title="省級衛視" tvg-name="广东南方卫视",广东南方卫视
+http://caonima.898757.xyz/l/mpZGiTRCOMaMeBkxtOEy2IgF686vjocnQheRd_r7PSulGYpJk8-le2PmMKZmewYC/play
+#EXTINF:-1 group-title="省級衛視" tvg-name="北京卫视",北京卫视
+http://caonima.898757.xyz/l/KRUhwrKb5PR9SYDvMHah6-NDQzNXDY56ZktJuhFHK40RNHIn5yTrFSpOGi4G7WXn/play
+#EXTINF:-1 group-title="省級衛視" tvg-name="广西卫视",广西卫视
+http://caonima.898757.xyz/l/N8YlpJKWtnGjGXbnPPS3NPNstfruiBb30Uucqqeip373sbaOiRKei9TO_N_2FPI-/play
+#EXTINF:-1 group-title="省級衛視" tvg-name="湖北卫视",湖北卫视
+http://caonima.898757.xyz/l/Pk39c1tJve82Wem_t0EBKKWOYVMP1SWYg4Ho0QxuHqRiJ4-wGoYXlm9odxoAASxr/play
+#EXTINF:-1 group-title="省級衛視" tvg-name="四川卫视",四川卫视
+http://caonima.898757.xyz/l/B66u6a5H3z0TkUOUcJalRU9V37g02kluqGRHYJs9bX_jRRXnccDezz7XRlMWlxAL/play
+#EXTINF:-1 group-title="港澳台" tvg-name="凤凰卫视",凤凰卫视
+http://caonima.898757.xyz/l/vk-kQ5yk4y8pYnejd9tDoJrlpy3xQubIBOwM6jq3IpwMb9Verc9rbylrOukAwHeX/play
+#EXTINF:-1 group-title="港澳台" tvg-name="凤凰卫视",凤凰卫视 (線路2)
+http://caonima.898757.xyz/l/9e4TUM5UlRDAcMJ3ojaN2kL4F6EC2p8mC4TgyaeKxxaWpZuieR6T329JCDSJ555j/play
+#EXTINF:-1 group-title="港澳台" tvg-name="鳳凰資訊",鳳凰資訊
+http://caonima.898757.xyz/l/YxmI77u_vWrwbytOPfdFv8L903YgtlVDm3r0kJEtPhriNmJEXTxmwwrEVY0_qFIS/play
+#EXTINF:-1 group-title="港澳台" tvg-name="鳳凰資訊",鳳凰資訊 (線路2)
+http://caonima.898757.xyz/l/piPJYH1X565FG2ae2hHvunnP1fMZg0LWrKiftxFeE8Jgl6jqVVofbXSyxTOLmgjL/play
 #EXTINF:-1 group-title="港澳台" tvg-name="翡翠台",翡翠台
 http://caonima.898757.xyz/l/HvDtxkzw6ZxnJVlQX0N--WVH-_URUDs3nb_qIa7sgHy2GBvmaWRtX72P08dKrkkc/index.m3u8
-#EXTINF:-1 group-title="港澳台" tvg-name="翡翠台 4K",翡翠台 4K
-http://caonima.898757.xyz/l/dQK86V9hf9FuDPMpsmBj70RiEYVM-plaA98RKYppJMNKzlHpA0Tua0RoFzBd11EG/index.m3u8
+#EXTINF:-1 group-title="港澳台" tvg-name="翡翠台",翡翠台 (線路2)
+http://caonima.898757.xyz/l/W6s1cpBo0v-ZEwDGm1aWG71ja-AycIo5mwQ-fCOxkz7OIxoawxc_ERTsMVhukgDi/play
+#EXTINF:-1 group-title="港澳台" tvg-name="翡翠台 (Back up 1)",翡翠台 (Back up 1)
+http://caonima.898757.xyz/l/DbdBtHvA4UlRwkycgmwiT7PUGWykrUExcLH2dv-tsrKXbispuuzOf1gZDxGCjH1n/play
+#EXTINF:-1 group-title="港澳台" tvg-name="凤凰香港",凤凰香港
+http://caonima.898757.xyz/l/MjqA7wHo9giFqMZk_TCdTlQtulfrr4VBf4rVmcrvUhbbJ2KbAjBiq7tKblLq0mts/play
+#EXTINF:-1 group-title="港澳台" tvg-name="凤凰香港",凤凰香港 (線路2)
+http://caonima.898757.xyz/l/Fzj-Mxli_e0MgKO8RPvNNoX-ZdeEiLI-6Gszewd5fniRKoLKNvyT7YIbbGm2-Iwb/index.m3u8
+#EXTINF:-1 group-title="港澳台" tvg-name="无线财经资讯台",无线财经资讯台
+http://caonima.898757.xyz/l/0S-YoR9yuwYLqN9dooHrRnH18wc0Ad-2mFw4ykb2PG6BErLN2V5qgxH6LXQ38kM1/play
+#EXTINF:-1 group-title="港澳台" tvg-name="RHK 31",RHK 31
+http://caonima.898757.xyz/l/aeJ0sjvpvNDG82EMAURb-gCrSNvuOXaDYIQ1MsxJwAXSxbR4Evrf0OnUkJ3ARaSz/play
+#EXTINF:-1 group-title="港澳台" tvg-name="RHK 32",RHK 32
+http://caonima.898757.xyz/l/s81xLV9bdGbwDZ9z77QbQRHl7CSZyDP2FluDryxa-VAtmqbBbR-l_ddZkmlK9EVz/play
+#EXTINF:-1 group-title="港澳台" tvg-name="Viu6",Viu6
+http://caonima.898757.xyz/l/-s8Bdxrk1oavcYYLIp4l2UstzSzgAqtV_WLvMpQH18k0t-1CyHg--8M8lJMMzz9V/play
+#EXTINF:-1 group-title="港澳台" tvg-name="TVBS 歡樂台",TVBS 歡樂台
+http://caonima.898757.xyz/l/3uwfWyePxE7kYp_-OlZSUzq5hhCijnkRmujPtm5U83cRslDBcj8mFuyeFkn2Lbct/play
+#EXTINF:-1 group-title="港澳台" tvg-name="TVBS HD",TVBS HD
+http://caonima.898757.xyz/l/13XRRS1ZvACKm9h2l1BFPYJI-Zr8xBD0-O2sngX5TubvPa0Oyj5wpGcvi5TxX7qX/play
 #EXTINF:-1 group-title="港澳台" tvg-name="中天娱乐 CTI Entertaiment",中天娱乐 CTI Entertaiment
-http://caonima.898757.xyz/l/BTphkr6zawFn3_g81-ostooJGrOfgFjL9dNxrR778nd57T53oZq_BTxOduDJD3mq/index.m3u8
+http://caonima.898757.xyz/l/MKYIatfKTvNvqwHM8USYOifKCIVwR3q7AydX67AHr32xGPItbvVn1G0zHVgxgNsY/play
 #EXTINF:-1 group-title="港澳台" tvg-name="中天综合 CTI Metro",中天综合 CTI Metro
 http://caonima.898757.xyz/l/0PNREsgtfvOtTPKOVsLADKYxH2QN30Q4TNBvVAgHAPzqBHsiRaiJtOAvR2n2YqUg/index.m3u8
+#EXTINF:-1 group-title="港澳台" tvg-name="中天综合 CTI Metro",中天综合 CTI Metro (線路2)
+http://caonima.898757.xyz/l/XugXUxa66Fgc04wUPC9rlIFVChGxM2Np6mjgI-9pz77aocMujFTqUVzeteS1sSdt/play
+#EXTINF:-1 group-title="港澳台" tvg-name="中天亚洲台",中天亚洲台
+http://caonima.898757.xyz/l/R60XbLfNGUhKDUzf2mTjXczudcukWP1zbjp6v8yMGZGqrb-Qcfi1hhbjeE95a2ov/play
+#EXTINF:-1 group-title="港澳台" tvg-name="台视 TTV HD",台视 TTV HD
+http://caonima.898757.xyz/l/KvQzQKSVVD2hJ8gKP1HLa1FtxRtN224ewYAO6tHSUy4qEtEDJVfO9PoL4TuDaEO6/play
+#EXTINF:-1 group-title="港澳台" tvg-name="台视综合台",台视综合台
+http://caonima.898757.xyz/l/89ldpPjBBz5MNKviu7iww3qUuanM4pA6UCEK-RdAayecvuD3NGRD0cyGCx0kjZGK/play
+#EXTINF:-1 group-title="港澳台" tvg-name="中视 HD",中视 HD
+http://caonima.898757.xyz/l/T4ds8EVNDhEsAiZDvgKdmKjoUfd1RDdhFch3rH7aWvPLfEYw4md26ga1chwlG53u/play
+#EXTINF:-1 group-title="港澳台" tvg-name="民视 HD",民视 HD
+http://caonima.898757.xyz/l/DTpdxL6vzpyx06nK7PxXWZci_i56bBxuJdgFmhZzr6pt01v4Sk2aABJWTtyPAVA1/play
+#EXTINF:-1 group-title="港澳台" tvg-name="民视台湾台",民视台湾台
+http://caonima.898757.xyz/l/eztQYM2O_tYVTv0Doz6Uk_nVEZfg6fJc4nGfXG9Ufie2lvzNiRYj8XY2lHMelvis/play
+#EXTINF:-1 group-title="港澳台" tvg-name="华视 CTS HD",华视 CTS HD
+http://caonima.898757.xyz/l/9W7XlcJ4ApjJowF_ZIauQ6QSXoLDLSAAXZGa0hvZlaieLYn7y8t_uTcyKs3iphNx/play
+#EXTINF:-1 group-title="港澳台" tvg-name="公视 CTV",公视 CTV
+http://caonima.898757.xyz/l/DoMZirEzauoLFVoqjHDX2Hz0UQ-eKYtnxp8x0c-XV8Muaj9vGbRTZGSEsw7i13pi/play
+#EXTINF:-1 group-title="港澳台" tvg-name="八大第一 GTV First",八大第一 GTV First
+http://caonima.898757.xyz/l/GNmbg1umLfGIG5aRxNQa9O-cd0qC9ZS_UQ5C3qJq4eKTmR6enCzQ-aBEleZccojU/play
+#EXTINF:-1 group-title="港澳台" tvg-name="八大综合 GTV Metro",八大综合 GTV Metro
+http://caonima.898757.xyz/l/tkReY7dgaTS6x5_XzXzxabh6VZuRGb1d_G1-ktt1UJdQaEMtQ7Dpb4HsfV6ezyj6/play
+#EXTINF:-1 group-title="港澳台" tvg-name="八大戏剧 GTV Drama",八大戏剧 GTV Drama
+http://caonima.898757.xyz/l/JyE1yJE9CBlbV2MKr7IpWGu_RIBajfZ7Z4e2s22tGoURrzTVu9gxbtXgw7YIcrr2/play
+#EXTINF:-1 group-title="港澳台" tvg-name="HBO_HD",HBO_HD
+http://caonima.898757.xyz/l/I51iGcTyzz2ckICdRexX3_Jxz8FZNVCDIQHeboADNY2K1MQkwz-CCc0IOCL6rM-E/play
+#EXTINF:-1 group-title="港澳台" tvg-name="HBO_HD",HBO_HD (線路2)
+http://caonima.898757.xyz/l/UwIcYnGxTHYkVS9YUnzUbn4tybOzKCx4AbQ1rkbqAyykRiHyDgnDOkgNCX-aVVz4/play
 #EXTINF:-1 group-title="港澳台" tvg-name="HBO_HITS",HBO_HITS
-http://caonima.898757.xyz/l/Aak7g-fDyHDYlnSFZlcLkiwf_GnFNevdJdkZNsmJ-KXbcNdAG_hnXpGnJHkO_b15/index.m3u8
-#EXTINF:-1 group-title="港澳台" tvg-name="纬来体育台",纬来体育台
-http://caonima.898757.xyz/l/KZ1a17pDlr64Go2RYUh1ZlWDlYyIB87AMkVqr2a-BldEOO4meFHTlzGkKUHCJPvo/index.m3u8
-#EXTINF:-1 group-title="港澳台" tvg-name="纬来体育台",纬来体育台 (線路2)
-http://caonima.898757.xyz/l/dvsmZxb7Qvl2AAOodpL0KiN4QNv5_liiwfz69CXe4t_6Q1O2ipZnidBUGy5f8yZ4/index.m3u8
+http://caonima.898757.xyz/l/hys5NwR4iki9ZlPHqMc5s0bouTOJagKD1ptOaecg4yGo9ljAIZkHTSMzNBRaQ27U/play
+#EXTINF:-1 group-title="港澳台" tvg-name="HBO_HITS",HBO_HITS (線路2)
+http://caonima.898757.xyz/l/-eK6c0nEORFsmUkRPr7Z1b-bp0vSF2V-BS3nhWnmbk5w9cD6Mg0vFDTLiGeX_PuC/play
+#EXTINF:-1 group-title="港澳台" tvg-name="HBO Signature Taiwan",HBO Signature Taiwan
+http://caonima.898757.xyz/l/481tmWSysTF3ezab9nnxbrK73-IcoIucZIAH1pQ8Q7L7_aXOUmPC3W49xSDZZXpe/play
+#EXTINF:-1 group-title="港澳台" tvg-name="HBO Signature Taiwan",HBO Signature Taiwan (線路2)
+http://caonima.898757.xyz/l/vxqR-fS8-3DVDsCKmP85SB_8Dkwb8PUqCDWf19DTqwvvjLYZmiQ6V-Bgbaqp0evK/play
+#EXTINF:-1 group-title="港澳台" tvg-name="三立台湾 Sanli Taiwan",三立台湾 Sanli Taiwan
+http://caonima.898757.xyz/l/-gTP4E_SXJGCwwW7r9xcs0vuFKIgQbNSqGXakRgT4cxf6vXrxCYO4Xogh3_FrG4Y/play
+#EXTINF:-1 group-title="港澳台" tvg-name="三立综合 Sanli Metro",三立综合 Sanli Metro
+http://caonima.898757.xyz/l/IftutHPnVSFyuZsDtBFYiOuRl_Zq_exqHJeVbSmjaTf8pLJ1ZTGCfyuRZoWb04oh/play
+#EXTINF:-1 group-title="港澳台" tvg-name="三立都会台",三立都会台
+http://caonima.898757.xyz/l/Vhu66ab8N65p1j-eaHsGHeCibjCqmtH9K7VlDwu2MHBgqKCOMcQYt2X4A9m_0JUj/play
+#EXTINF:-1 group-title="港澳台" tvg-name="东森综合 ETTV Metro",东森综合 ETTV Metro
+http://caonima.898757.xyz/l/60rf0hrSipCl-ziZyq6SxyD-uxAxDlj-AXr3L5dqysQZZyARbuHbKSicJIOEYcFH/play
+#EXTINF:-1 group-title="港澳台" tvg-name="东森戏剧 ETTV Drama",东森戏剧 ETTV Drama
+http://caonima.898757.xyz/l/qWTlCm3u0ogqQCRZHCoX4De9u9pzKlffhTI65s25_5x3dXvx9pv7w8gxbu0w0zUb/play
+#EXTINF:-1 group-title="港澳台" tvg-name="公视2",公视2
+http://caonima.898757.xyz/l/8z8JTTiPFD_7DvCHucvfTgi4olVuQvwNDr-HhWEJB7TYcfgUJTlcRBFOHxHUdQa0/play
 #EXTINF:-1 group-title="港澳台" tvg-name="纬来日本台",纬来日本台
-http://caonima.898757.xyz/l/W8S1dsuy9vceBPXWzhzC-1ertJPoTps3-j2-uDJ_YSO0xP1q83A4k7AlnkLdQUfc/index.m3u8
+http://caonima.898757.xyz/l/8-XCho0xkdDKKMCoiZdrY0S7srTw2iIYjx66xSoxsrwcpUbFWuA72xGE1u1FU7wJ/play
+#EXTINF:-1 group-title="港澳台" tvg-name="纬来电影台",纬来电影台
+http://caonima.898757.xyz/l/lsHsSzq5JJlOs5QZMuTClIPW-c7B3E1LnzXRCOMTBwKqieOFuLJ3Ip6M4e09y7SM/play
+#EXTINF:-1 group-title="港澳台" tvg-name="纬来体育台",纬来体育台
+http://caonima.898757.xyz/l/mG2AgabNAVdj4cONfrgH8WU31HOHuVPG1C9OGwhl3fgO_nUUWeLoFeK9cU39a-5K/play
 #EXTINF:-1 group-title="港澳台" tvg-name="纬来综合台",纬来综合台
-http://caonima.898757.xyz/l/_uy8ohRJOnvcNMk-VlBVtTo-SSLamGyWk2jdrD_bOS3kvkMoO3ZQqZy9kZ0vP8WR/index.m3u8
+http://caonima.898757.xyz/l/BuOaOoCDe5w9hha70lZ4CpEYr-cD5XtPBcTSaVq9fMTsTAs3WnTdArlq4DKU0nJ4/play
+#EXTINF:-1 group-title="港澳台" tvg-name="纬来育乐",纬来育乐
+http://caonima.898757.xyz/l/W6xw_BCGOIvIjSsdx4QL45nWlHqaiI8B77xv9XkyIimbvkTnIeds7JBq4FP10ZLY/play
+#EXTINF:-1 group-title="港澳台" tvg-name="纬来精彩",纬来精彩
+http://caonima.898757.xyz/l/ryxw8_0EZPwxo0cTQsvETfkYxL8GlKmCvcpxYhi0VlWI0hNX955qRgkzg6TJMkk0/play
+#EXTINF:-1 group-title="港澳台" tvg-name="东森电影 ETTV Movie",东森电影 ETTV Movie
+http://caonima.898757.xyz/l/NPuHXW7F-wpMDJi-v1OjZ2GRsbPXev2SiIco0iND0DYU1JXeTySjLqzqtG5H8Uw7/play
+#EXTINF:-1 group-title="港澳台" tvg-name="东森电影 ETTV Movie",东森电影 ETTV Movie (線路2)
+http://caonima.898757.xyz/l/RvkQ4E6I3wk2G9gX6XfXXkWuPZLEqNu3Xjrm-7QFrAnYL-S5VGyril1eM2a5121L/play
+#EXTINF:-1 group-title="港澳台" tvg-name="东森洋片 ETTV Western",东森洋片 ETTV Western
+http://caonima.898757.xyz/l/59h1Wj7Nl0EBQVj4KQJsdADjuTx1_dPeitB0E6W2uEGKjiC3YPTeVbPx5ED-zYv3/play
+#EXTINF:-1 group-title="港澳台" tvg-name="东森洋片 ETTV Western",东森洋片 ETTV Western (線路2)
+http://caonima.898757.xyz/l/g23fKv_Gdq9e7adNcH-AzBg6lBUQvvSt7KOFvq6e5LCu2CUWxK1JbBotsdkPhIL-/play
+#EXTINF:-1 group-title="港澳台" tvg-name="东森幼幼 Yoyo TV",东森幼幼 Yoyo TV
+http://caonima.898757.xyz/l/9RZvF2PLPieWoAarEk8L0zTeQWq0mWWrcnJRXT-Hb_hapDsClQDf2TUVxdJOdaIO/play
+#EXTINF:-1 group-title="港澳台" tvg-name="东森幼幼 Yoyo TV",东森幼幼 Yoyo TV (線路2)
+http://caonima.898757.xyz/l/lGz16nCPXyxesqI8rhlGlSkkf4yHcSCe5d4AHbeU_7NssOuLY5spKORWXIaKbU4A/play
+#EXTINF:-1 group-title="港澳台" tvg-name="爱尔达戏剧台",爱尔达戏剧台
+http://caonima.898757.xyz/l/Yz85bjZyUrerJDDXCOWIIVPQ9pTDMvbdt8G8Z2iKX3Ud8dxfF4CvTQae9pG-wC56/play
+#EXTINF:-1 group-title="港澳台" tvg-name="TVBS News 新聞台",TVBS News 新聞台
+http://caonima.898757.xyz/l/bKWFj5YkXWdBoGRBK5vBz-55wsR7C9T8ZUehsLofU56AalCSXrNYes7eN4SafzIy/play
+#EXTINF:-1 group-title="港澳台" tvg-name="TVBS News 新聞台",TVBS News 新聞台 (線路2)
+http://caonima.898757.xyz/l/zWyy8C1VFCFIjqdoufg-2fBGOWYdIieKuNu9YzBe8O0c7M9sHohl1xB7Hz4uKiaJ/play
+#EXTINF:-1 group-title="港澳台" tvg-name="東森新聞 ETTV News",東森新聞 ETTV News
+http://caonima.898757.xyz/l/QoXa1d6V-IVzkauI3mSQ2XjvALv_g1Rl6RNDI_FMi8XkV1gMi1b5ZL4eULBAU6cY/play
+#EXTINF:-1 group-title="港澳台" tvg-name="東森新聞 ETTV News",東森新聞 ETTV News (線路2)
+http://caonima.898757.xyz/l/MnXLxgW-FJiG-rYUccWoqi6YSw5p6NgLFYHdHlmyuKvSg0eXeFnyUA2z3208-ZEs/play
+#EXTINF:-1 group-title="港澳台" tvg-name="東森財經新聞 ETTV Business",東森財經新聞 ETTV Business
+http://caonima.898757.xyz/l/2Ny3sdWpPHwknu2EJC2uA9qUXrBmOdBNCDy6t4k7LSZ42xg1D4RmFlN7LyYAgZM2/play
+#EXTINF:-1 group-title="港澳台" tvg-name="東森財經新聞 ETTV Business",東森財經新聞 ETTV Business (線路2)
+http://caonima.898757.xyz/l/k2yQZ9NzFcI7ct-15AlsFiTPF96fLANXv3Y3VoKrZmOsJfu_AWLkIjwwKsNV476A/play
+#EXTINF:-1 group-title="港澳台" tvg-name="中天新聞 CTI News",中天新聞 CTI News
+http://caonima.898757.xyz/l/sJ5WkOAd_-D7SmU3nvhYBltvv40NMruxpMAeAOTSAo2-Rq5KuWNapLs96PDol1ls/play
+#EXTINF:-1 group-title="港澳台" tvg-name="中天新聞 CTI News",中天新聞 CTI News (線路2)
+http://caonima.898757.xyz/l/-R_4OipdrZhdcz8MxkxhNOhv22v90wbE9bHLuYaZBw2VpBB6CSRQ5qSzoOo4Q9BB/play
+#EXTINF:-1 group-title="港澳台" tvg-name="台視新聞台 TTV News",台視新聞台 TTV News
+http://caonima.898757.xyz/l/q6I7IfdTpFacFHTNBR4i2qUG_n4CFz-CH3wIYUO8AFhfCNc76csRVvt588M48Z-g/play
+#EXTINF:-1 group-title="港澳台" tvg-name="台視新聞台 TTV News",台視新聞台 TTV News (線路2)
+http://caonima.898757.xyz/l/Ye_ljJwed-BJJCfG_vnagg_IIh1mmDZOTG1BT27B7N_ksV69b5Cl0gpIEpCrF9j9/play
+#EXTINF:-1 group-title="港澳台" tvg-name="民視新聞台 FTV News",民視新聞台 FTV News
+http://caonima.898757.xyz/l/0Vi0Q0CYjiU41TtmvHlwyDu4zdkpBsnutr0Fbdvgyc8HHP9l3rJ3PDdZx_jtiSdt/play
+#EXTINF:-1 group-title="港澳台" tvg-name="民視新聞台 FTV News",民視新聞台 FTV News (線路2)
+http://caonima.898757.xyz/l/TWHNOYaokBjnQv6VDWLWX-ApE8obkgeFHUEaqLeeDbcEHSb6UfdE6PHrkbmc3NiP/play
+#EXTINF:-1 group-title="港澳台" tvg-name="中視新聞台",中視新聞台
+http://caonima.898757.xyz/l/5unUVQe89O5fQ07oPjTriWkimwToTk_as_Pi9DLKK5GgRpOohpXzfoXTaartDQ7P/play
+#EXTINF:-1 group-title="港澳台" tvg-name="中視新聞台",中視新聞台 (線路2)
+http://caonima.898757.xyz/l/WZ0ZoOG71P5OYD75-tNKDrk2IF0zdHRjMmwp0zGk1LcIvPFhg1p5rEo2sVlDZpbi/play
+#EXTINF:-1 group-title="港澳台" tvg-name="Discovery Kids Tamil",Discovery Kids Tamil
+http://caonima.898757.xyz/l/9p0r8eKXwvUeq1k67L7Y-SRwnueFKKjctURH1p-v92BF7V2fWIK2WhYvtQCJKPV3/play
+#EXTINF:-1 group-title="港澳台" tvg-name="Fox News",Fox News
+http://caonima.898757.xyz/l/gLHLLq8cWENhQn1FPNW-Bb92r3-U6Oj2riM-XustsZy-5Y8-PKZCefnHzImJWTYJ/play
+#EXTINF:-1 group-title="港澳台" tvg-name="HBO HD",HBO HD
+http://caonima.898757.xyz/l/0KfArcApibF3iTvZTPeprd3XmrPYJPpU_VNHyHpXhRlFNhA5t29xoEZ630PnJD02/play
+#EXTINF:-1 group-title="港澳台" tvg-name="HBO HD",HBO HD (線路2)
+http://caonima.898757.xyz/l/oZnnAx6iBQN5CD378gb-VtINLyoztRL1RvrKLBjNNdVMu5EPJjcNwjfFoyB3YB0U/play
+#EXTINF:-1 group-title="體育節目" tvg-name="T Sports 7",T Sports 7
+http://caonima.898757.xyz/l/KvO7TIpRpypCdbAGfTRygP6DKBu1OB8dZvGWDyvMwtae2fvfrA9ZuenpGDPF2bKr/play
+#EXTINF:-1 group-title="體育節目" tvg-name="T Sports 7",T Sports 7 (線路2)
+http://caonima.898757.xyz/l/MjIngr37-B5pjzMNyvojzP4x-O05r6c8vWrCGiTDhkxmqZ2NaXfNiqB4rrxigUdG/play
+#EXTINF:-1 group-title="港澳台" tvg-name="NOW爆谷粤",NOW爆谷粤
+http://caonima.898757.xyz/l/C4tHr7L4qVooOjx8MZROnJccUVsghLFVukLsMpvq9vor6e15BPvYHKcpcnbrz-1J/play
+#EXTINF:-1 group-title="港澳台" tvg-name="ViuTV",ViuTV
+http://caonima.898757.xyz/l/It5H-8hQw-c8orQa1caA0AYPH1Pl9K4zrkcKvv0RNrJh3zgW5CSOWPO1GEyMWYBO/index.m3u8
+#EXTINF:-1 group-title="港澳台" tvg-name="Now新闻台",Now新闻台
+http://caonima.898757.xyz/l/RJm_KZYWQkumj4h8mJR0_7WYCXZ9niCbljv2ktl7Q3xR1214wJtgIoihJeSayrQJ/index.m3u8
+#EXTINF:-1 group-title="港澳台" tvg-name="HOY TV",HOY TV
+http://caonima.898757.xyz/l/sueFnqNhKzPbQmmn-ohnxWdxl4N5A0XUxmUtXC3eOFUOnDm8dQRn28WZwdDvjtIN/index.m3u8
+#EXTINF:-1 group-title="港澳台" tvg-name="凤凰中文",凤凰中文
+http://caonima.898757.xyz/l/CCS2Dywd11Nfz558QSIxYOgVMBQcSDy3dki6hOct9j1Vc-aWspWNepSYXHpUgHiM/index.m3u8
+#EXTINF:-1 group-title="港澳台" tvg-name="凤凰资讯",凤凰资讯
+http://caonima.898757.xyz/l/QrK9mDo1AKKpqDyB36_0wdnWE7irPD5ExBxwYxR7zSq2L6u_t1NmXUaJJMs0mo-D/index.m3u8
+#EXTINF:-1 group-title="港澳台" tvg-name="翡翠台 4K",翡翠台 4K
+http://caonima.898757.xyz/l/dQK86V9hf9FuDPMpsmBj70RiEYVM-plaA98RKYppJMNKzlHpA0Tua0RoFzBd11EG/index.m3u8
+#EXTINF:-1 group-title="港澳台" tvg-name="黃金翡翠台",黃金翡翠台
+http://caonima.898757.xyz/l/FyS9u0Ya1NMgen9er0acilVIiKjBk4q7LQyZMIqddcutNKGzc-qLQyQRtp22U10M/index.m3u8
+#EXTINF:-1 group-title="港澳台" tvg-name="NHK World-Japan",NHK World-Japan
+http://caonima.898757.xyz/l/MHUmui6Az-AmqHtAfN0l2bzJ-lcLfgqvoi8JpSTQHP8Snvq4YXZMsPp4QOzWznUe/index.m3u8
+#EXTINF:-1 group-title="港澳台" tvg-name="NHK World-Japan",NHK World-Japan (線路2)
+http://caonima.898757.xyz/l/CgSPiFrMC_fX6O0RYNRFx4Xdjzixzh4mpFdYk62ha-YE7agcuh4KxAlVw1-xNTDw/index.m3u8
+#EXTINF:-1 group-title="港澳台" tvg-name="ViuTVsix",ViuTVsix
+http://caonima.898757.xyz/l/q5jOVZ3qGO_nzwlM0iDqGIJYVT27x1ygjLmtTuY6MTD_m7UTBnuaVvW5mwst8qPr/index.m3u8
+#EXTINF:-1 group-title="港澳台" tvg-name="RTHK31",RTHK31
+http://caonima.898757.xyz/l/N9rwpXFvVIx8aOeVjpZCn4H3O4t0BMUAMrurwmCynhTcP0H_tHFpytWfZjAIzv15/index.m3u8
+#EXTINF:-1 group-title="港澳台" tvg-name="TVBS精采台",TVBS精采台
+http://caonima.898757.xyz/l/3jQsYZus3avM-3Fof0U0P7eIgzvm9ZgBVq9NdiB1IqWFZ3dCsdTvxifMcV2mtfEE/index.m3u8
 #EXTINF:-1 group-title="港澳台" tvg-name="三立綜合台",三立綜合台
 http://caonima.898757.xyz/l/NJMyGS1MgpmDcy2Suz5jvgu0bEpqeAXFFxt2mJpgKQhPEtNQZwSR1krhw3EUedN3/index.m3u8
-#EXTINF:-1 group-title="港澳台" tvg-name="中天新聞 CTI News",中天新聞 CTI News
-http://caonima.898757.xyz/l/vn6RI6siKYHnF29ri-P-TQ7cw7LVI4CNwK0114i2N6LiL4xI2K4jzABHhOwLLcYn/index.m3u8
-#EXTINF:-1 group-title="港澳台" tvg-name="中視",中視
-http://caonima.898757.xyz/l/91dHmY8jT6lZzlmhOhG2Ysmy1w7SZ3ePCi7ZwlsH-1Snq1k529Ud9D0rM2NaxOoc/index.m3u8
-#EXTINF:-1 group-title="省級衛視" tvg-name="人間衛視",人間衛視
-http://caonima.898757.xyz/l/R0KY7wYdEVucFwbHac_wixfZKfBbbw6huUFyT_gQjarDSbNCy2bim1XOqQ6ARf5m/index.m3u8
-#EXTINF:-1 group-title="港澳台" tvg-name="八大綜藝台",八大綜藝台
-http://caonima.898757.xyz/l/0WSlxM9zuxmo7jQ-t4Y7Nz0p1Uhv2OwTVSQDYpy2vaL9Hf88brfJvZYJSrNFUU6I/index.m3u8
-#EXTINF:-1 group-title="港澳台" tvg-name="東森購物一台",東森購物一台
-http://caonima.898757.xyz/l/S0HnorM0mavkH6i1Keryh04dl8rtI7GR1evggohykysD92Rd1h_YSitaST0VkXdM/index.m3u8
-#EXTINF:-1 group-title="港澳台" tvg-name="東森購物三台",東森購物三台
-http://caonima.898757.xyz/l/x9eAdoj_yfXj3dd7OhW7q4vNqdezkQDIDr0-5Iz7OapN0CQkOan-sGBE8cS2znrg/index.m3u8
-#EXTINF:-1 group-title="港澳台" tvg-name="東森購物二台",東森購物二台
-http://caonima.898757.xyz/l/XBzae-96FpnfActqx8mOSfmIPk_e7SjHmqNytw1oU9BTIaD5vUPEI_S7ZSQchmCr/index.m3u8
-#EXTINF:-1 group-title="港澳台" tvg-name="民視",民視
-http://caonima.898757.xyz/l/0meI0lS5VcfH5JUDWSd34ri9sUQlBnl8xx24NieYKWc6LQGrlGb805NaEC_gTq1R/index.m3u8
 #EXTINF:-1 group-title="港澳台" tvg-name="民視台灣台",民視台灣台
 http://caonima.898757.xyz/l/7wQlwd_Yrcf9gXSY8ocectx7W2EVn5m76A6wb2NEDtvncRFHcQuKwsdkO6_5jrW8/index.m3u8
 #EXTINF:-1 group-title="港澳台" tvg-name="民視第一台",民視第一台
@@ -71,38 +345,42 @@ http://caonima.898757.xyz/l/S5umkuhozwoukwCmWim3FExQ2c-cGTVREfgYtdZF6n1iap7Jaoh6
 http://caonima.898757.xyz/l/owcxzrIICovlCU5ci3u7DF7gSXDSpN5-7HIbPZ4PJIVRNguBwzWXOg1mgzCGkRId/index.m3u8
 #EXTINF:-1 group-title="港澳台" tvg-name="民視綜藝台",民視綜藝台
 http://caonima.898757.xyz/l/M-iDadYfXq8aUkA4RT8D2-vAAKwSEe-BbmzELBcTsiSOuQB_T2NE0TuaQ7zhdxc-/index.m3u8
-#EXTINF:-1 group-title="港澳台" tvg-name="TVBS",TVBS
-http://caonima.898757.xyz/l/LKfz1Z10xupyOIRLeCwk9qZBNj0u2QrRZgHsQwhCgqIMlYXSGVOm88HMcAj75gKh/index.m3u8
+#EXTINF:-1 group-title="港澳台" tvg-name="NHK WORLD-JAPAN",NHK WORLD-JAPAN
+http://caonima.898757.xyz/l/QPdBAD0mtSsygkaAqP5MUMlWjWqGyW-BXRdXw-Lmqnyr8plwZSzH7dmtlptG5v70/index.m3u8
 #EXTINF:-1 group-title="港澳台" tvg-name="TVBS新聞",TVBS新聞
 http://caonima.898757.xyz/l/Jr3pJ_F1NvrV7ms3f_i01xZFpSh9bORBcVlWb0OohLcQx79ejL0SKgW08IYjV2mJ/index.m3u8
 #EXTINF:-1 group-title="港澳台" tvg-name="三立新聞iNEWS",三立新聞iNEWS
 http://caonima.898757.xyz/l/AywmrsrtoWTYK9xaKB44_-u18jE9HrFmo_o5tX4XjUEBKeU6Qb0Q9PZI9Glm9_v6/index.m3u8
 #EXTINF:-1 group-title="港澳台" tvg-name="中視新聞",中視新聞
 http://caonima.898757.xyz/l/RUIPJK-fRP7fkbTltpzL0HZeySB_aROcqTsOKAVTP_8AsS81nPlxEKKTTM-8BwEn/index.m3u8
-#EXTINF:-1 group-title="港澳台" tvg-name="寰宇新聞台灣台",寰宇新聞台灣台
-http://caonima.898757.xyz/l/ag4mWLZGOUYPN3EM_kwALOqfoacE-Hk0p6qiJi8lrVzImCmbRVjr2JfgFvFPheAR/index.m3u8
 #EXTINF:-1 group-title="港澳台" tvg-name="東森新聞台",東森新聞台
 http://caonima.898757.xyz/l/n1BAvnACjLLyHMoUhT3tsh1K58sKkofFIipR06UQGFRHcEojRCK2_PGwnPUjhL_L/index.m3u8
 #EXTINF:-1 group-title="港澳台" tvg-name="東森財經新聞台",東森財經新聞台
 http://caonima.898757.xyz/l/W3iVw_P6SkGx-kIa-Avx8239v2GQhEpTf4plzVHV4sL0yFk9fLaTrhUoXmKwWG9J/index.m3u8
-#EXTINF:-1 group-title="港澳台" tvg-name="民視新聞台",民視新聞台
-http://caonima.898757.xyz/l/5PZ6N1Y2lIj-Qnb0SDkUBSQ6OS2DqTDdmchzcJgqhdNzbjaTQ5NTzmzTysbbPoEA/index.m3u8
 #EXTINF:-1 group-title="港澳台" tvg-name="華視新聞",華視新聞
 http://caonima.898757.xyz/l/T0IKtlL3XfKfY_KhsjMMS6OWCIjdjCphOvBADVOx9_PZXszdVbXrCKmQIw27T6Ur/index.m3u8
-#EXTINF:-1 group-title="港澳台" tvg-name="getwin sport運動台",getwin sport運動台
-http://caonima.898757.xyz/l/rMjd1zL0riYse3o2i1p5T1HzFgbi8XLRLCXtweP02qDtPDM80e4Rmbo2utVXoQr7/index.m3u8
 #EXTINF:-1 group-title="港澳台" tvg-name="愛爾達生活旅遊台",愛爾達生活旅遊台
 http://caonima.898757.xyz/l/x8bVv1k4q9WhtpTKr_M-ENHOK3PhNrJSLNAIlJXSyAZRiThGJk2-x3oOu4h_GhWU/index.m3u8
-#EXTINF:-1 group-title="港澳台" tvg-name="八大精彩台",八大精彩台
-http://caonima.898757.xyz/l/4oF3WyvwVyGNruime1dLdLlmsAaYvYaMCoWV2DI3UoF189pH46OlLe_vwgcrfR_h/index.m3u8
+#EXTINF:-1 group-title="港澳台" tvg-name="民視旅遊台",民視旅遊台
+http://caonima.898757.xyz/l/7jYJxzSQRIJlI16zm3gUBOb0tyAfy3I1WK7Oi6vZeFfRuP6qLlhEGoadGFut5ezy/index.m3u8
 #EXTINF:-1 group-title="港澳台" tvg-name="民視影劇台",民視影劇台
 http://caonima.898757.xyz/l/so_8aRVQR2Hpiwt-TAzMtWn07PY5Em8Ye3vdIvHm_wB-LpRv9RCA66ZDcNTH28F9/index.m3u8
+#EXTINF:-1 group-title="港澳台" tvg-name="552 Discovery Channel",552 Discovery Channel
+http://caonima.898757.xyz/l/ywRmP5Av38LWJ17E26zGLJmdOwJbi2FLngbBx-nmbiTsJvSBCYf1h8YuN6TelU1k/index.m3u8
 #EXTINF:-1 group-title="體育節目" tvg-name="NBA Tv",NBA Tv
 http://caonima.898757.xyz/l/NkwffLRY5MBLso83wqXUJAyjgvbpS3lEIW8ACoeGBItq14a6cq5Pnm04yC1yDs9z/play
+#EXTINF:-1 group-title="體育節目" tvg-name="NBA TV (1080p)",NBA TV (1080p)
+http://caonima.898757.xyz/l/ArYPaqSSYlPCD2tQua-d5K0UlHPqRLEx-KGtn-FKvxZsqwF69alozXqUn6dB-Ggt/index.m3u8
+#EXTINF:-1 group-title="體育節目" tvg-name="641 Sports NBA",641 Sports NBA
+http://caonima.898757.xyz/l/dzs1U7v9Vo4hoEzNxSS9GjI8LvmYQLGSxs_UPkr3bjKjhy3Yf464l8qGbh4a5Z8U/index.m3u8
 #EXTINF:-1 group-title="體育節目" tvg-name="EUROSPORT 1",EUROSPORT 1
 http://caonima.898757.xyz/l/1c7UjpmoAsWz4F1w1AJUpc-dodOeMauAsKl1eZoqxs1xWRl8vcd9P5Hl6TGJjA5x/index.m3u8
+#EXTINF:-1 group-title="體育節目" tvg-name="EUROSPORT 2",EUROSPORT 2
+http://caonima.898757.xyz/l/9YBSviPTT4_X6Nk7393vCG2_0Qw1UzBSU9ocx19KvZ91ke8WxnZ5Vjr5NyYk4cK1/index.m3u8
 #EXTINF:-1 group-title="體育節目" tvg-name="广东体育",广东体育
 http://caonima.898757.xyz/l/Jnx-XrgGEmLPoUU7HKKsTN_0jScTLsUSq_W13lpVtMh2dx16HCt46kStwYkMmHw7/index.m3u8
+#EXTINF:-1 group-title="體育節目" tvg-name="五星体育",五星体育
+http://caonima.898757.xyz/l/KO8MCtOD5YsvRaRIpnyduzVDMZYRdAd_evg6xNcrT8m_C6raOUaaQptlBQFhKoFl/index.m3u8
 #EXTINF:-1 group-title="體育節目" tvg-name="ACI Sport TV SD (1080p)",ACI Sport TV SD (1080p)
 http://caonima.898757.xyz/l/I1SZbN4cjE-1xwMSwXE39Jw8Q335XmQB5nlu98ph_UK-4tVVp5uStRgDnrqKL92g/play
 #EXTINF:-1 group-title="體育節目" tvg-name="Africa 24 Sport (1080p)",Africa 24 Sport (1080p)
@@ -191,8 +469,8 @@ http://caonima.898757.xyz/l/MO6bGCWDn6M7WychqEq2IUtzwxjR88x_hOrtCxB3uu-vWHi4sFyt
 http://caonima.898757.xyz/l/RrBbw1SpW7CIkB9bHOWoDbgnHuen5VTbneK-vLSyBhL-e6sPZj_m4mSBUCjttNtX/play
 #EXTINF:-1 group-title="體育節目" tvg-name="Swerve Sports (720p)",Swerve Sports (720p)
 http://caonima.898757.xyz/l/Ig41SHLoN0hwJUcwWg2K1fVKndU6fyGx3Vurithp3VFMRNjGusAyXVCBR28o92MT/play
-#EXTINF:-1 group-title="體育節目" tvg-name="T Sports 7",T Sports 7
-http://caonima.898757.xyz/l/MjIngr37-B5pjzMNyvojzP4x-O05r6c8vWrCGiTDhkxmqZ2NaXfNiqB4rrxigUdG/play
+#EXTINF:-1 group-title="體育節目" tvg-name="Turkmenistan Sport (406p) [Not 24/7]",Turkmenistan Sport (406p) [Not 24/7]
+http://caonima.898757.xyz/l/m3Rvz844n8zHl0s1Y6s3SI6DeyTj0_fVhcx6SMuL09VZeZ1_CquY8rZqpZyZmfiE/play
 #EXTINF:-1 group-title="體育節目" tvg-name="TVR Sport",TVR Sport
 http://caonima.898757.xyz/l/Jb6_9N5mLEUQjX-B8dvwcHmNmJgL6ALhOICPpsBbhQoLLPDjO9htAZ753DbACMwR/play
 #EXTINF:-1 group-title="港澳台" tvg-name="TVS Bowling Network (720p)",TVS Bowling Network (720p)
@@ -217,10 +495,6 @@ http://caonima.898757.xyz/l/1SlQZURFy7fcCx352MTQ5QydGm-j1V4afzhh4FtYlfMEc0hnSwid
 http://caonima.898757.xyz/l/7zB_Sd938kNbw7IRaYEnIsU_-_aKMIobqOjJKf8HBufiSrAAdNUFw8TJrwF2VpQu/index.m3u8
 #EXTINF:-1 group-title="港澳台" tvg-name="NHK WORLD JAPAN",NHK WORLD JAPAN
 http://caonima.898757.xyz/l/fc2O7_DIltCbJzV6yo9rjKRTpc1J0-tFMxIJtJDdVLzXA2DLyMdNvLEskHUQtJHH/index.m3u8
-#EXTINF:-1 group-title="港澳台" tvg-name="NHK World-Japan",NHK World-Japan
-http://caonima.898757.xyz/l/MHUmui6Az-AmqHtAfN0l2bzJ-lcLfgqvoi8JpSTQHP8Snvq4YXZMsPp4QOzWznUe/index.m3u8
-#EXTINF:-1 group-title="港澳台" tvg-name="Discovery Asia",Discovery Asia
-http://caonima.898757.xyz/l/33K95NSQfI8dnyDDcBTnTFvGgiZAERJiUFtpSbAi08AmVhl361V_L3EdP3uP8wAt/index.m3u8
 #EXTINF:-1 group-title="央視頻道" tvg-name="CCTV1综合",CCTV1综合
 http://caonima.898757.xyz/l/BRfxJ_t8k6YNRWjwlXqk6vizb2cHg-vi-VxwpjWgBwr4Yg_RTWW26wASGplQmK3L/play
 #EXTINF:-1 group-title="央視頻道" tvg-name="CCTV2财经",CCTV2财经
@@ -273,5 +547,7 @@ http://caonima.898757.xyz/l/PwurmWCd-UBqVGERSdtCj-kXxvdX0F2NXDypfxoUmX8EL7pprpyF
 http://caonima.898757.xyz/l/npGBOys40_6SRyypfU8nkR4BwBLtI3vALuVFM5CnAb-8EK4Xvth6FIXJ1witqd0B/play
 #EXTINF:-1 group-title="港澳台" tvg-name="Discovery Turbo TV",Discovery Turbo TV
 http://caonima.898757.xyz/l/06LEfVyE0r7eECwltKA7F0JNpq9L91eAQBm-P6vvgXImBzQI0y5ABdzapBwtOC5v/play
+#EXTINF:-1 group-title="港澳台" tvg-name="CNN International",CNN International
+http://caonima.898757.xyz/l/daAxPvvBUc-to-4X19Cz2YVRH2H0SqylDg-ieTQ5YyheJzFoEl0KIb-FCWg9zzTf/play
 #EXTINF:-1 group-title="央視頻道" tvg-name="CCTV13 CN",CCTV13 CN
 http://caonima.898757.xyz/l/PY92QuMj_T2CS5FYeizq5hzR6DvRzOwt99Wpqci9QzsrnJFdo0BOmeVb4596weF_/play
